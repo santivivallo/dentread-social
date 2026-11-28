@@ -283,3 +283,4 @@
 {"ts": "2026-11-27T21:54:58+00:00", "evento": "post_generado", "origen": "schedule", "corrida": "46072488172", "kind": "paper", "id": "paper-42150341", "slug": "paper-42150341", "modo": "paper", "redaccion": "curada"}
 {"ts": "2026-11-27T21:54:58+00:00", "evento": "corrida", "origen": "schedule", "corrida": "46072488172", "pedidos": 1, "listos": 1, "descartados": 0, "preview": false}
 {"ts": "2026-11-27T21:55:37+00:00", "evento": "publicado", "origen": "schedule", "corrida": "46072488172", "carpeta": "out/2026-11-27-paper-42150341", "plataformas": ["instagram"], "resultados": {"instagram": "17938567722420145"}}
+{"ts": "2026-11-28T18:44:48+00:00", "evento": "llamada_modelo", "origen": "schedule", "corrida": "46177462397", "ok": true, "modelo": "gemini-flash-latest", "motivo": ""}
