@@ -1,7 +1,55 @@
 {
-  "fecha": "2026-11-28",
-  "generado": "2026-11-28T18:44:48Z",
-  "guiones": [],
-  "descartados": [],
+  "fecha": "2026-11-29",
+  "generado": "2026-11-29T19:06:06Z",
+  "guiones": [
+    {
+      "titulo": "IA en la consulta: ¿realidad o mito?",
+      "formato": "X razones por las que…",
+      "gancho": "¿La IA reemplazará tu criterio clínico?",
+      "escenas": [
+        "Muestra un gráfico simple con el 43,3% de dentistas usando IA.",
+        "Explica que la IA es una herramienta de apoyo, no un reemplazo.",
+        "Recuerda que el 82,6% de los dentistas no planea usar IA para planes de tratamiento, reafirmando que tú tienes la última palabra."
+      ],
+      "cierre": "La IA ayuda, tú decides. ¿Ya la probaste en tu clínica?",
+      "fuente_url": "https://adanews.ada.org/ada-news/2026/november/",
+      "hechos": [
+        "ia-adopcion-433",
+        "ia-tratamiento-826"
+      ]
+    },
+    {
+      "titulo": "¿Tu competencia usa IA?",
+      "formato": "Última hora (noticia real con fuente)",
+      "gancho": "La IA dental ya llegó a Canadá.",
+      "escenas": [
+        "Menciona el titular sobre Pearl lanzando inteligencia artificial en Canadá.",
+        "Explica que la tecnología busca optimizar la inteligencia de la práctica.",
+        "Aclara que estas herramientas son asistentes para el análisis de radiografías, no diagnósticos finales."
+      ],
+      "cierre": "Mantente informado y lidera tu clínica con tecnología.",
+      "fuente_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT1hDNHZQaklQMkl0Y2U0dDF0bTd3S2pwbW55cTExUFhCLTExYVJ4c210Ui1BRnpUSEJWTXM0XzdWeV82dDlmcFFETFVNOVdPeGo0eFRjaXRSaDFBRW9abW5tM0E3NHM1aVcwV0RzaHgzZkdTUDBYY09Lbm51MXR4a2RWY0QxeHRFMm9YWVJqTzJNZw?oc=5",
+      "hechos": []
+    },
+    {
+      "titulo": "¿Qué es un agente de IA?",
+      "formato": "Problema → solución",
+      "gancho": "¿Agentes de IA? Te explico qué son.",
+      "escenas": [
+        "Define los agentes de IA como sistemas autónomos que ejecutan tareas específicas.",
+        "Menciona cómo en salud ya se usan para redactar informes radiológicos automáticamente.",
+        "Explica que para una clínica esto significa menos tiempo en burocracia y más tiempo con el paciente."
+      ],
+      "cierre": "La IA es tu nueva asistente. ¿Quieres saber cómo implementarla?",
+      "fuente_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOThFMWFOaHRJcm5Ed00zSDFMbjExNXYzSUVWRVFsdWxjTzh0c1htOFhCM3BQMWpITjVEc0FQQUNVSnVyYWdMcmctcVlLRVBqWkx2c1QzOVNnTEcxUFBzQVE2MFU5ZEl4bFFoWW9zV2lfWHN1NW9qYnQ4OVMyaGk5dDZwWDNQVkVZUkFnak54Q0sySGdkV2ZSOVEybnk?oc=5",
+      "hechos": []
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "El error de confiar ciegamente en la IA",
+      "motivo": "cifras sin respaldo: 100"
+    }
+  ],
   "fuentes": 34
 }
