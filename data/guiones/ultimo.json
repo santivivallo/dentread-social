@@ -1,55 +1,64 @@
 {
-  "fecha": "2026-11-29",
-  "generado": "2026-11-29T19:06:06Z",
+  "fecha": "2026-11-30",
+  "generado": "2026-11-30T23:59:49Z",
   "guiones": [
     {
-      "titulo": "IA en la consulta: ¿realidad o mito?",
-      "formato": "X razones por las que…",
-      "gancho": "¿La IA reemplazará tu criterio clínico?",
-      "escenas": [
-        "Muestra un gráfico simple con el 43,3% de dentistas usando IA.",
-        "Explica que la IA es una herramienta de apoyo, no un reemplazo.",
-        "Recuerda que el 82,6% de los dentistas no planea usar IA para planes de tratamiento, reafirmando que tú tienes la última palabra."
-      ],
-      "cierre": "La IA ayuda, tú decides. ¿Ya la probaste en tu clínica?",
-      "fuente_url": "https://adanews.ada.org/ada-news/2026/november/",
-      "hechos": [
-        "ia-adopcion-433",
-        "ia-tratamiento-826"
-      ]
-    },
-    {
-      "titulo": "¿Tu competencia usa IA?",
+      "titulo": "Pearl llega a Canadá",
       "formato": "Última hora (noticia real con fuente)",
-      "gancho": "La IA dental ya llegó a Canadá.",
+      "gancho": "¿Supiste lo último sobre IA dental?",
       "escenas": [
-        "Menciona el titular sobre Pearl lanzando inteligencia artificial en Canadá.",
-        "Explica que la tecnología busca optimizar la inteligencia de la práctica.",
-        "Aclara que estas herramientas son asistentes para el análisis de radiografías, no diagnósticos finales."
+        "Pearl acaba de lanzar su tecnología Practice Intelligence Dental AI en Canadá.",
+        "Esto confirma que la analítica con inteligencia artificial en clínicas sigue creciendo a pasos agigantados.",
+        "DentRead apoya al dentista mostrando hallazgos en radiografías, pero la decisión clínica final siempre es tuya."
       ],
-      "cierre": "Mantente informado y lidera tu clínica con tecnología.",
+      "cierre": "Descubre cómo apoyamos tus diagnósticos con DentRead.",
       "fuente_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT1hDNHZQaklQMkl0Y2U0dDF0bTd3S2pwbW55cTExUFhCLTExYVJ4c210Ui1BRnpUSEJWTXM0XzdWeV82dDlmcFFETFVNOVdPeGo0eFRjaXRSaDFBRW9abW5tM0E3NHM1aVcwV0RzaHgzZkdTUDBYY09Lbm51MXR4a2RWY0QxeHRFMm9YWVJqTzJNZw?oc=5",
       "hechos": []
     },
     {
-      "titulo": "¿Qué es un agente de IA?",
-      "formato": "Problema → solución",
-      "gancho": "¿Agentes de IA? Te explico qué son.",
+      "titulo": "No compres software que prometa diagnosticar",
+      "formato": "No compres esto (anti-venta)",
+      "gancho": "No compres IA que prometa diagnosticar",
       "escenas": [
-        "Define los agentes de IA como sistemas autónomos que ejecutan tareas específicas.",
-        "Menciona cómo en salud ya se usan para redactar informes radiológicos automáticamente.",
-        "Explica que para una clínica esto significa menos tiempo en burocracia y más tiempo con el paciente."
+        "Si un sistema te dice que reemplaza tu criterio o que diagnostica por ti, dudar es lo correcto.",
+        "Hoy el 22,8% de los dentistas usa IA para apoyo en imagenología visualizando hallazgos más rápido.",
+        "La herramienta apoya el análisis, pero tú como odontólogo tomas cada decisión clínica en la consulta."
       ],
-      "cierre": "La IA es tu nueva asistente. ¿Quieres saber cómo implementarla?",
-      "fuente_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOThFMWFOaHRJcm5Ed00zSDFMbjExNXYzSUVWRVFsdWxjTzh0c1htOFhCM3BQMWpITjVEc0FQQUNVSnVyYWdMcmctcVlLRVBqWkx2c1QzOVNnTEcxUFBzQVE2MFU5ZEl4bFFoWW9zV2lfWHN1NW9qYnQ4OVMyaGk5dDZwWDNQVkVZUkFnak54Q0sySGdkV2ZSOVEybnk?oc=5",
+      "cierre": "Prueba DentRead y potencia tu criterio profesional.",
+      "fuente_url": "https://adanews.ada.org/",
+      "hechos": [
+        "ia-imagen-228"
+      ]
+    },
+    {
+      "titulo": "El mito de la IA que decide sola",
+      "formato": "No vayas de listo (corrige un mito)",
+      "gancho": "La IA no decide el tratamiento",
+      "escenas": [
+        "Hay quienes creen que la inteligencia artificial vino a recetar o dictar el plan de tratamiento.",
+        "Lo cierto es que el 82,6% de los odontólogos no contempla usar IA para recomendaciones directas.",
+        "DentRead marca zonas sospechosas en tus radiografías para acelerar el análisis, pero el diagnóstico es tuyo."
+      ],
+      "cierre": "Suma DentRead como tu asistente radiológico hoy.",
+      "fuente_url": "https://adanews.ada.org/",
+      "hechos": [
+        "ia-tratamiento-826"
+      ]
+    },
+    {
+      "titulo": "Avances de IA en radiología de salud",
+      "formato": "Titular con dato (cifra verificada + fuente)",
+      "gancho": "La radiología lidera la salud digital",
+      "escenas": [
+        "Según reporta MobiHealthNews, la radiología encabeza la adopción de IA en todo el sector salud.",
+        "Sistemas avanzados ya analizan radiografías y TAC para redactar borradores de informes médicos.",
+        "En odontología, DentRead lleva esta tendencia a tu consulta, apoyando la lectura de placas sin reemplazar tu ojo clínico."
+      ],
+      "cierre": "Moderniza el análisis de tus radiografías con DentRead.",
+      "fuente_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRzVmaWJXb204S2FRN0Q5ZEpqZW5Ba09HN09aM3BRM3RTX0dVemc1aHBLMWpSSFdwbmt0aUJsdVY4R2pYLVhvemJGMEllZzdwc1dLZk91bDRuZ2ZzUS0tV2lpOU5FUm56Vk5KY2U4NUQzSWJmNUxpSnI2OVA4UE95QkR3?oc=5",
       "hechos": []
     }
   ],
-  "descartados": [
-    {
-      "titulo": "El error de confiar ciegamente en la IA",
-      "motivo": "cifras sin respaldo: 100"
-    }
-  ],
+  "descartados": [],
   "fuentes": 34
 }
