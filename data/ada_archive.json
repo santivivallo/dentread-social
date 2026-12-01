@@ -6007,7 +6007,10 @@
    "buckets": [
     "datos"
    ],
-   "first_seen": "2026-W47"
+   "first_seen": "2026-W47",
+   "used": true,
+   "published_on": "2026-12-01",
+   "cierre": "La cifra describe. No decide. La decisión sigue siendo de quien atiende."
   },
   "https://adanews.ada.org/ada-news/2026/november/state-dental-associations-work-to-expand-veterans-access-to-care/": {
    "title": "State dental associations work to expand veterans’ access to care",
@@ -6894,8 +6897,9 @@
   ],
   "2026-W48": [
    "https://adanews.ada.org/ada-news/2026/november/ada-other-groups-offer-resources-to-help-dentists-support-patients-with-disabilities-caregivers/"
-  ]
+  ],
+  "2026-W49": []
  },
- "runs": 513,
+ "runs": 529,
  "deepest_page": 12
 }
