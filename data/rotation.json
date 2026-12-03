@@ -2,7 +2,7 @@
  "themes": {
   "costo-barrera": "2026-11-18",
   "utilizacion": "2026-10-21",
-  "consolidacion-dso": "2026-08-21",
+  "consolidacion-dso": "2026-12-03",
   "medicaid-adultos": "2026-08-24",
   "demografia-dentista": "2026-08-26",
   "cdt-sin-codigo-ia": "2026-09-02",
@@ -18,8 +18,8 @@
   "dental-vs-medico": "2026-11-18",
   "intencion-vs-visita": "2026-08-19",
   "utilizacion-seguro": "2026-08-19",
-  "medicaid-dso-caida": "2026-08-21",
-  "propietarios-caida": "2026-08-21",
+  "medicaid-dso-caida": "2026-12-03",
+  "propietarios-caida": "2026-12-03",
   "medicaid-38-estados": "2026-08-24",
   "medicaid-reembolso": "2026-08-24",
   "medicaid-genero": "2026-08-26",
@@ -52,7 +52,7 @@
   "seguimiento-continuidad": "2026-10-12",
   "eficiencia-flujo-clinico": "2026-10-26"
  },
- "count": 43,
+ "count": 44,
  "externos": {
   "news-56913837": "2026-08-14",
   "paper-41204923": "2026-08-14",
