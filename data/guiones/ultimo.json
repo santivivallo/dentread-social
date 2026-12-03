@@ -1,54 +1,66 @@
 {
-  "fecha": "2026-12-02",
-  "generado": "2026-12-02T08:37:52Z",
+  "fecha": "2026-12-03",
+  "generado": "2026-12-03T13:15:37Z",
   "guiones": [
     {
-      "titulo": "Adopción de IA en imagenología",
+      "titulo": "IA en radiología: ¿Más precisión?",
       "formato": "Titular con dato (cifra verificada + fuente)",
-      "gancho": "¿El 22,8% de dentistas usa IA?",
+      "gancho": "¿La IA realmente mejora tu diagnóstico dental?",
       "escenas": [
-        "Así es, según datos del HPI de la ADA, un 22,8% de los dentistas ya usa inteligencia artificial en imagenología.",
-        "DentRead se integra a tu flujo radiológico para marcar hallazgos sospechosos en segundos.",
-        "Esto te ayuda a agilizar el análisis, pero recuerda: tú siempre mantienes el control clínico final."
+        "Muestra un dentista analizando una radiografía con cara de duda.",
+        "Texto en pantalla: 'Un estudio reciente confirma que radiólogos con IA son más precisos'.",
+        "Cita el dato: 'MedCity News reporta mayor precisión con herramientas de IA'.",
+        "Recuerda: La IA es tu asistente, tú eres el experto que decide el plan de tratamiento."
       ],
-      "cierre": "Prueba DentRead y optimiza la lectura de tus radiografías hoy.",
-      "fuente_url": "https://adanews.ada.org/",
-      "hechos": [
-        "ia-imagen-228"
-      ]
-    },
-    {
-      "titulo": "Avances en IA y radiología",
-      "formato": "Problema → solución",
-      "gancho": "¿Te agobia analizar decenas de radiografías diarias?",
-      "escenas": [
-        "La revisión continua de imágenes radiológicas puede generar sobrecarga en la jornada clínica.",
-        "Herramientas como DentRead apoyan la lectura al resaltar zonas de atención en segundos.",
-        "Tú validas cada indicación, ahorrando tiempo sin perder el criterio profesional."
-      ],
-      "cierre": "Prueba DentRead en tu consulta y trabaja con mayor fluidez.",
+      "cierre": "¿Ya integraste IA en tu clínica? Cuéntanos tu experiencia.",
       "fuente_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVk9oTERMYVJHaTVOcVhTUEFnQmY3Q0NRN3pUSFQ1OTdxeUY4eFY5OGRNOWgwcTgwV1phN0dWdGhpU1hzVEdJbnBfOE92eHlvdEozZU1zamkyeVNHeDRRZGxEblNKbE43SDRNcjFKbnFmWTZTV09yWHhwSnE5YlNJNXpDbmtMNnJPSTU4M1BnbVdrcURIVmlNWmY5Y3pEOEVOVUdFeVhHRUx5TFNnSU9ZamVCNzFoQlNtbERfa254ZDFhZw?oc=5",
       "hechos": []
     },
     {
-      "titulo": "Agentes de IA en atención de salud",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "Nuevos agentes de IA llegan a salud",
+      "titulo": "¿IA para todo? Cuidado con el hype",
+      "formato": "No vayas de listo (corrige un mito)",
+      "gancho": "No toda la IA dental es igual.",
       "escenas": [
-        "Plataformas como Carrot lanzan agentes de IA para acompañar etapas de embarazo y posparto.",
-        "Esta tendencia busca automatizar la gestión y el soporte informativo constante para los pacientes.",
-        "Para tu consulta, integrar herramientas asistenciales de IA significa optimizar la comunicación mientras tú te enfocas en la atención clínica."
+        "Muestra a alguien intentando usar IA para todo en la clínica.",
+        "Texto: 'El 82,6% de los dentistas no planea usar IA para recomendaciones de tratamiento'.",
+        "Explica: La IA ayuda a leer, no a decidir por ti.",
+        "Enfatiza: Tu criterio clínico es irremplazable."
       ],
-      "cierre": "Conoce cómo la IA complementa tu práctica dental con DentRead.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWU4ekozMWtueFd6WmY1cWVHWlhDb3N2M2ZBdkR0SUduZ1ZBWGFTU3ZoUUE5VDY3UDNGaEludGZjYkhibUM4bWJFRnJEWU1NT3JLQ0lJbzNQc0xaZUJQNWRZQTNnRGw1ZmRrLURkb3ZtTFJPYzBpdTBlSkJBNEhtejVRVjlUclkyaWVwaXBYd3h3US1zYU41aQ?oc=5",
+      "cierre": "Usa la tecnología para potenciar tu ojo clínico, no para reemplazarlo.",
+      "fuente_url": "https://adanews.ada.org/",
+      "hechos": [
+        "ia-tratamiento-826"
+      ]
+    },
+    {
+      "titulo": "La competencia se mueve rápido",
+      "formato": "Última hora (noticia real con fuente)",
+      "gancho": "¿Viste lo que hizo 3Shape y Henry Schein?",
+      "escenas": [
+        "Muestra una noticia sobre la integración de escaneos e IA.",
+        "Texto: '3Shape y Henry Schein One ahora vinculan diagnósticos por IA'.",
+        "Comenta: La tecnología avanza, pero el control sigue en tus manos.",
+        "Muestra a un dentista usando DentRead para validar sus hallazgos."
+      ],
+      "cierre": "Mantente a la vanguardia sin perder tu autonomía.",
+      "fuente_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU2xsYkdDQm8yRWhyUEdTUGZxQTBlMG1SdkRXckVfUldxd3Fibk5uUUpKT3BkT1RsRWpPSGdjRkRkOWpLbXR6WjVWQTVfbjlhMGZjeWphQUxGakJ6LUtfcmFrRUdER21aa1hPSlJHWTJJZmYtWlZnX1NYWlJSa09FNDJERFBZb0NxZXZHcVF1YnNKSGhrSnE4RE1WNjBvSFpwVXZZS3JWeVdJSVcwRlJsaXBZQm5venJfeXQtTXNxVF9iVEk1YnNzcFF0dUxnbkdnel9iWnZfNDlTY0wyZG5rRmpFbUs5M3hxc1ctelNabmY5dHgzN21IdG1B?oc=5",
+      "hechos": []
+    },
+    {
+      "titulo": "¿Qué es un Agente de IA?",
+      "formato": "X razones por las que…",
+      "gancho": "¿Qué significa 'Agente de IA' para ti?",
+      "escenas": [
+        "Define: Un agente de IA no es solo un chat, es una herramienta que ejecuta tareas.",
+        "Ejemplo: Automatizar reportes o gestionar registros de pacientes.",
+        "Beneficio: Menos tiempo en burocracia, más tiempo con el paciente.",
+        "Advierte: Siempre supervisa lo que el agente hace."
+      ],
+      "cierre": "La IA llegó para ayudarte, no para quitarte el mando. ¿Qué tarea delegarías hoy?",
+      "fuente_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVERmSGNEdUVCWnV0TjN6c2x4QzlzRVlSeVBuR0s3dkVMY0lHQ0dTcU1DT0JCOUdNWUlMVUpBQUlLZ1Q2ZDlraXgwT1lWRjVkZE1waGphRDZkZjJLRk9pMTVCYkNlaTJBUWZ2RFpsbGdZTElIYWtrVU9mZThzeGpxOEw4OTh0aE5kUHhaQy1DUG5JalFmQTZSZlhzMHFlaWtKZ2s4?oc=5",
       "hechos": []
     }
   ],
-  "descartados": [
-    {
-      "titulo": "Percepción del paciente sobre IA dental",
-      "motivo": "cifras sin respaldo: 100"
-    }
-  ],
+  "descartados": [],
   "fuentes": 34
 }
