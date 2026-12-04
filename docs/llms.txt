@@ -50,6 +50,7 @@
 
 ## Articles
 
+- [Support for radiographic analysis · DentRead Insights](https://dentread-social.pages.dev/apoyo-analisis-radiografico/): Image review competes with the schedule, the patient in the chair and the time available.
 - [Purchasing decisions are centralizing · DentRead Insights](https://dentread-social.pages.dev/consolidacion-dso/): Purchasing decisions are centralizing. Selling to a practice and selling to a group are two different businesses.
 - [ADA responds to continued reports of MetLife offsetting payments owed to dentists · DentRead Insights](https://dentread-social.pages.dev/news-87041056/): The American Dental Association suggested that dentists request detailed information from MetLife regarding any discount or claim for overpayment collecti…
 - [Oral Health in Early and Advanced Stages (1-4) of Chronic Kidney Disease: A Systematic Review and Meta-Analysis · DentRead Insights](https://dentread-social.pages.dev/paper-42150341/): This work sought to evaluate oral health parameters in patients with chronic kidney disease in stages 1 to 4, through a systematic review and meta-analysi…
@@ -89,7 +90,6 @@
 - [Consistency in clinical assessment · DentRead Insights](https://dentread-social.pages.dev/consistencia-evaluacion/): Inter-observer variability in radiographic interpretation is documented in the dental literature.
 - [Who practices and where · DentRead Insights](https://dentread-social.pages.dev/demografia-dentista/): Who practices and where. Distribution explains access better than headcount does.
 - [Coverage sets volume · DentRead Insights](https://dentread-social.pages.dev/medicaid-adultos/): Coverage sets volume. Where the benefit is broad, utilization rises: the bottleneck is coverage, not clinical capacity.
-- [Support for radiographic analysis · DentRead Insights](https://dentread-social.pages.dev/apoyo-analisis-radiografico/): Radiographic analysis is a cognitively demanding task repeated dozens of times a day.
 - [Efficacy of supportive peri-implant therapy in the management of peri-implant mucositis and peri-implantitis: A systematic review · DentRead Insights](https://dentread-social.pages.dev/paper-41204923/): This systematic review of 25 studies (9 randomized controlled trials, 13 cohort, and 3 case-control) evaluated the effectiveness of supportive peri-implan…
 - [ADA calls out UnitedHealthcare credentialing portal for doubling dentists’ paperwork · DentRead Insights](https://dentread-social.pages.dev/news-60814929/): The American Dental Association requested that UnitedHealthcare accept credentialing data directly from the CAQH platform instead of requiring duplicate p…
 - [Proposed ADA standard specifies requirements for comprehensive, consistent dental EOBs · DentRead Insights](https://dentread-social.pages.dev/news-56913837/): The American Dental Association presented a proposal to standardize explanation of benefits reports across clinics and insurers, with a deadline to submit…
@@ -136,6 +136,7 @@
 
 ### Artículos
 
+- [La revisión de imágenes convive con la agenda, el paciente en el sillón y el tiempo disponible · DentRead Insights](https://dentread-social.pages.dev/es/apoyo-analisis-radiografico/): Una segunda mirada no reemplaza a nadie. Ordena la primera. 🦷
 - [El mapa de clínicas cambió · DentRead Insights](https://dentread-social.pages.dev/es/consolidacion-dso/): Quien decide ya no está en el sillón. Vender a un grupo es otro negocio. 🦷
 - [Ajustaban cuentas descontándole a otros · DentRead Insights](https://dentread-social.pages.dev/es/news-87041056/): La cifra describe. No decide. La decisión sigue siendo de quien atiende. 🦷
 - [24 estudios sobre riñones miraron la boca · DentRead Insights](https://dentread-social.pages.dev/es/paper-42150341/): Una revisión ordena lo que ya se sabía. Ahí se ve qué sigue sin estudiarse. 🦷
@@ -175,7 +176,6 @@
 - [La variabilidad entre observadores en la interpretación radiográfica está documentada en la literatura odontológica · DentRead Insights](https://dentread-social.pages.dev/es/consistencia-evaluacion/): Un criterio parejo no se pide. Se sostiene con un registro que alguien mire. 🦷
 - [No faltan dentistas en todas partes · DentRead Insights](https://dentread-social.pages.dev/es/demografia-dentista/): Sumar un dentista lleva meses. Recuperar una hora de agenda, no. 🦷
 - [Cubrir no es lo mismo que pagar · DentRead Insights](https://dentread-social.pages.dev/es/medicaid-adultos/): Ampliar cobertura llena la agenda. Terminar el tratamiento es otro problema. 🦷
-- [El análisis radiográfico es una tarea de alta carga cognitiva que se repite decenas de veces por jornada · DentRead Insights](https://dentread-social.pages.dev/es/apoyo-analisis-radiografico/): Una segunda mirada no reemplaza a nadie. Ordena la primera. 🦷
 - [25 estudios sobre implantes y un resultado borroso · DentRead Insights](https://dentread-social.pages.dev/es/paper-41204923/): Una revisión ordena lo que ya se sabía. Ahí se ve qué sigue sin estudiarse. 🦷
 - [Cargar dos veces lo mismo para atender · DentRead Insights](https://dentread-social.pages.dev/es/news-60814929/): El promedio del país no es tu promedio. Medí el tuyo antes de compararte. 🦷
 - [Cobrarle a los seguros podría ser más fácil · DentRead Insights](https://dentread-social.pages.dev/es/news-56913837/): El promedio del país no es tu promedio. Medí el tuyo antes de compararte. 🦷

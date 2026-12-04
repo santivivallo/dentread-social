@@ -6080,6 +6080,59 @@
    "used": true,
    "published_on": "2026-11-25",
    "cierre": "El promedio del país no es tu promedio. Medí el tuyo antes de compararte."
+  },
+  "https://adanews.ada.org/ada-news/2026/december/senate-passes-action-for-dental-health-act/": {
+   "title": "Senate passes Action for Dental Health Act",
+   "published": "2026-12-04",
+   "category": "Government",
+   "score": 0.0,
+   "buckets": [],
+   "first_seen": "2026-W49"
+  },
+  "https://adanews.ada.org/ada-news/2026/december/hpi-allied-dental-education-program-graduates/": {
+   "title": "HPI: Allied dental education program graduates",
+   "published": "2026-12-04",
+   "category": "Education",
+   "score": 8.0,
+   "buckets": [
+    "clinica",
+    "datos"
+   ],
+   "first_seen": "2026-W49"
+  },
+  "https://adanews.ada.org/ada-news/2026/december/ada-urges-congress-to-bring-ensuring-lasting-smiles-act-to-floor-for-vote/": {
+   "title": "ADA urges Congress to bring Ensuring Lasting Smiles Act to floor for vote",
+   "published": "2026-12-04",
+   "category": "Government",
+   "score": 0.0,
+   "buckets": [],
+   "first_seen": "2026-W49"
+  },
+  "https://adanews.ada.org/ada-news/2026/december/ada-prepares-for-potential-2027-congressional-proposals/": {
+   "title": "ADA prepares for potential 2027 congressional proposals",
+   "published": "2026-12-03",
+   "category": "Government",
+   "score": 0.0,
+   "buckets": [],
+   "first_seen": "2026-W49"
+  },
+  "https://adanews.ada.org/ada-news/2026/december/ada-foundation-awards-inaugural-dental-student-scholarships-to-2-unc-students/": {
+   "title": "ADA Foundation awards inaugural dental student scholarships to 2 UNC students",
+   "published": "2026-12-03",
+   "category": "Education",
+   "score": 2.0,
+   "buckets": [
+    "clinica"
+   ],
+   "first_seen": "2026-W49"
+  },
+  "https://adanews.ada.org/ada-news/2026/december/ada-news-to-go-fully-digital-in-2027/": {
+   "title": "ADA News to go fully digital in 2027",
+   "published": "2026-12-03",
+   "category": "Around The ADA",
+   "score": 0.0,
+   "buckets": [],
+   "first_seen": "2026-W49"
   }
  },
  "weeks": {
@@ -6898,8 +6951,15 @@
   "2026-W48": [
    "https://adanews.ada.org/ada-news/2026/november/ada-other-groups-offer-resources-to-help-dentists-support-patients-with-disabilities-caregivers/"
   ],
-  "2026-W49": []
+  "2026-W49": [
+   "https://adanews.ada.org/ada-news/2026/december/ada-foundation-awards-inaugural-dental-student-scholarships-to-2-unc-students/",
+   "https://adanews.ada.org/ada-news/2026/december/ada-news-to-go-fully-digital-in-2027/",
+   "https://adanews.ada.org/ada-news/2026/december/ada-prepares-for-potential-2027-congressional-proposals/",
+   "https://adanews.ada.org/ada-news/2026/december/ada-urges-congress-to-bring-ensuring-lasting-smiles-act-to-floor-for-vote/",
+   "https://adanews.ada.org/ada-news/2026/december/hpi-allied-dental-education-program-graduates/",
+   "https://adanews.ada.org/ada-news/2026/december/senate-passes-action-for-dental-health-act/"
+  ]
  },
- "runs": 539,
+ "runs": 555,
  "deepest_page": 12
 }
