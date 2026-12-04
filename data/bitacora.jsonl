@@ -300,3 +300,4 @@
 {"ts": "2026-12-03T15:38:13+00:00", "evento": "post_generado", "origen": "schedule", "corrida": "47139727715", "kind": "data", "id": "consolidacion-dso", "slug": "consolidacion-dso", "modo": "data", "redaccion": "modelo"}
 {"ts": "2026-12-03T15:38:13+00:00", "evento": "corrida", "origen": "schedule", "corrida": "47139727715", "pedidos": 1, "listos": 1, "descartados": 0, "preview": false}
 {"ts": "2026-12-03T15:38:53+00:00", "evento": "publicado", "origen": "schedule", "corrida": "47139727715", "carpeta": "out/2026-12-03-consolidacion-dso", "plataformas": ["instagram"], "resultados": {"instagram": "18116985761628962"}}
+{"ts": "2026-12-04T19:46:07+00:00", "evento": "llamada_modelo", "origen": "schedule", "corrida": "47410611991", "ok": true, "modelo": "gemini-flash-latest", "motivo": "ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=40)"}

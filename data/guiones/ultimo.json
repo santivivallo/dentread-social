@@ -1,66 +1,45 @@
 {
-  "fecha": "2026-12-03",
-  "generado": "2026-12-03T13:15:37Z",
+  "fecha": "2026-12-04",
+  "generado": "2026-12-04T19:46:07Z",
   "guiones": [
     {
-      "titulo": "IA en radiología: ¿Más precisión?",
+      "titulo": "IA en radiología: ¿Qué dicen los datos?",
       "formato": "Titular con dato (cifra verificada + fuente)",
-      "gancho": "¿La IA realmente mejora tu diagnóstico dental?",
+      "gancho": "¿La IA ya diagnostica por ti?",
       "escenas": [
-        "Muestra un dentista analizando una radiografía con cara de duda.",
-        "Texto en pantalla: 'Un estudio reciente confirma que radiólogos con IA son más precisos'.",
-        "Cita el dato: 'MedCity News reporta mayor precisión con herramientas de IA'.",
-        "Recuerda: La IA es tu asistente, tú eres el experto que decide el plan de tratamiento."
+        "Muestra un titular de prensa sobre IA en radiología.",
+        "Aparece el dato: 22,8% de dentistas ya usa IA en diagnóstico.",
+        "El dentista sigue al mando: la IA es solo una herramienta de apoyo."
       ],
-      "cierre": "¿Ya integraste IA en tu clínica? Cuéntanos tu experiencia.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVk9oTERMYVJHaTVOcVhTUEFnQmY3Q0NRN3pUSFQ1OTdxeUY4eFY5OGRNOWgwcTgwV1phN0dWdGhpU1hzVEdJbnBfOE92eHlvdEozZU1zamkyeVNHeDRRZGxEblNKbE43SDRNcjFKbnFmWTZTV09yWHhwSnE5YlNJNXpDbmtMNnJPSTU4M1BnbVdrcURIVmlNWmY5Y3pEOEVOVUdFeVhHRUx5TFNnSU9ZamVCNzFoQlNtbERfa254ZDFhZw?oc=5",
-      "hechos": []
-    },
-    {
-      "titulo": "¿IA para todo? Cuidado con el hype",
-      "formato": "No vayas de listo (corrige un mito)",
-      "gancho": "No toda la IA dental es igual.",
-      "escenas": [
-        "Muestra a alguien intentando usar IA para todo en la clínica.",
-        "Texto: 'El 82,6% de los dentistas no planea usar IA para recomendaciones de tratamiento'.",
-        "Explica: La IA ayuda a leer, no a decidir por ti.",
-        "Enfatiza: Tu criterio clínico es irremplazable."
-      ],
-      "cierre": "Usa la tecnología para potenciar tu ojo clínico, no para reemplazarlo.",
-      "fuente_url": "https://adanews.ada.org/",
+      "cierre": "La IA sugiere, tú decides. ¿Ya la probaste en tu clínica?",
+      "fuente_url": "https://adanews.ada.org/ada-news/2026/november/",
       "hechos": [
-        "ia-tratamiento-826"
+        "ia-imagen-228"
       ]
     },
     {
-      "titulo": "La competencia se mueve rápido",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "¿Viste lo que hizo 3Shape y Henry Schein?",
-      "escenas": [
-        "Muestra una noticia sobre la integración de escaneos e IA.",
-        "Texto: '3Shape y Henry Schein One ahora vinculan diagnósticos por IA'.",
-        "Comenta: La tecnología avanza, pero el control sigue en tus manos.",
-        "Muestra a un dentista usando DentRead para validar sus hallazgos."
-      ],
-      "cierre": "Mantente a la vanguardia sin perder tu autonomía.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU2xsYkdDQm8yRWhyUEdTUGZxQTBlMG1SdkRXckVfUldxd3Fibk5uUUpKT3BkT1RsRWpPSGdjRkRkOWpLbXR6WjVWQTVfbjlhMGZjeWphQUxGakJ6LUtfcmFrRUdER21aa1hPSlJHWTJJZmYtWlZnX1NYWlJSa09FNDJERFBZb0NxZXZHcVF1YnNKSGhrSnE4RE1WNjBvSFpwVXZZS3JWeVdJSVcwRlJsaXBZQm5venJfeXQtTXNxVF9iVEk1YnNzcFF0dUxnbkdnel9iWnZfNDlTY0wyZG5rRmpFbUs5M3hxc1ctelNabmY5dHgzN21IdG1B?oc=5",
-      "hechos": []
-    },
-    {
       "titulo": "¿Qué es un Agente de IA?",
-      "formato": "X razones por las que…",
-      "gancho": "¿Qué significa 'Agente de IA' para ti?",
+      "formato": "Efectos secundarios (prospecto con beneficios)",
+      "gancho": "¿Qué es un 'Agente de IA'?",
       "escenas": [
-        "Define: Un agente de IA no es solo un chat, es una herramienta que ejecuta tareas.",
-        "Ejemplo: Automatizar reportes o gestionar registros de pacientes.",
-        "Beneficio: Menos tiempo en burocracia, más tiempo con el paciente.",
-        "Advierte: Siempre supervisa lo que el agente hace."
+        "Un agente de IA no es solo un chat; es un sistema que ejecuta tareas solo.",
+        "Como un asistente digital que organiza datos o flujos de trabajo.",
+        "Para una clínica: significa menos carga administrativa y más tiempo con pacientes."
       ],
-      "cierre": "La IA llegó para ayudarte, no para quitarte el mando. ¿Qué tarea delegarías hoy?",
-      "fuente_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVERmSGNEdUVCWnV0TjN6c2x4QzlzRVlSeVBuR0s3dkVMY0lHQ0dTcU1DT0JCOUdNWUlMVUpBQUlLZ1Q2ZDlraXgwT1lWRjVkZE1waGphRDZkZjJLRk9pMTVCYkNlaTJBUWZ2RFpsbGdZTElIYWtrVU9mZThzeGpxOEw4OTh0aE5kUHhaQy1DUG5JalFmQTZSZlhzMHFlaWtKZ2s4?oc=5",
+      "cierre": "La tecnología avanza rápido. ¿Quieres saber cómo aplicarlo en tu consulta?",
+      "fuente_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzdSLXlGUmpJeDZyZVVSSjN1elFHUHhyb08yOWtaRkhTcUNCUUNabXc2b0lIZVJSNE50alZYR0lOOEhvT3pvR05UYW12cUVERC0zZnBGQlhqa182SlNSUXh3dng1UDVwWnlYUVBrcWZJOENhSFk5U2hMLXFhOE56Z3dOWVRjd2UtUzdIU0ItQkx6X0ZicEFZdk9PcmRjc2tBMDJzR3lB?oc=5",
       "hechos": []
     }
   ],
-  "descartados": [],
-  "fuentes": 34
+  "descartados": [
+    {
+      "titulo": "¿Por qué no usar IA para todo?",
+      "motivo": "cifras sin respaldo: 100"
+    },
+    {
+      "titulo": "¿Tu competencia ya usa IA?",
+      "motivo": "cifras sin respaldo: 1, 2, 3, 43"
+    }
+  ],
+  "fuentes": 39
 }
