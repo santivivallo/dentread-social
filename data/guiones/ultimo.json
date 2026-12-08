@@ -1,64 +1,7 @@
 {
   "fecha": "2026-12-08",
-  "generado": "2026-12-08T00:26:56Z",
-  "guiones": [
-    {
-      "titulo": "Auditorías de seguros más rápidas con IA",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "¿Pearl lanzó IA para reducir rechazos?",
-      "escenas": [
-        "Salió la noticia de que Pearl lanzó 'Clean Claims', una herramienta de IA para reducir rechazos de seguros dentales.",
-        "Esto demuestra que la inteligencia artificial no viene a reemplazar al odontólogo, sino a agilizar la gestión administrativa y clínica.",
-        "Con DentRead aplicamos esa misma eficiencia asistida en tus radiografías, apoyando tu análisis para que trabajes más tranquilo."
-      ],
-      "cierre": "Descubre cómo apoyamos tu práctica en dentread.com",
-      "fuente_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQmhUeTZ3SVRJdkVKNzVURHZUVjRiZjVXcWxHUUktZC12c1VCWWVxSnJtUTlJNXhqRnlpV3NyUThEdkZzUjRsRTBpdmVwRjJCboznUFqM3BTUjJHZUg5cTZGVVFUNG9yWW43dXVXcEVfMnJEODdKTGktcnRfdmRuVHNMaE9WSWN3dXBWQnRIZlpPU3YyZGVPZ3cwVzg4ZmdXbm91YlM4VHF6V1pQRTY4aEU5SGhFaDVvZ2NtT0p2ZXhZYmUwZko1VUJROVQ5MjhZbW5ETVB3THRyMmQ4U1NPY3ZNY3BrQlJoc0E?oc=5",
-      "hechos": []
-    },
-    {
-      "titulo": "Tu IA no toma decisiones por ti",
-      "formato": "Pedimos disculpas (falso comunicado)",
-      "gancho": "Queremos pedir disculpas a nuestros usuarios",
-      "escenas": [
-        "Pedimos disculpas si pensaste que DentRead iba a diagnosticar por ti o firmar tus fichas clínicas.",
-        "La verdad es que el 82,6% de los dentistas no usa IA para tratamiento, porque el criterio clínico siempre es tuyo.",
-        "DentRead solo te da una segunda lectura rápida de radiografías para apoyarte, pero la decisión final la tomas tú."
-      ],
-      "cierre": "Prueba el apoyo asistido de DentRead en nuestra web.",
-      "fuente_url": "https://adanews.ada.org/ada-news/2026/november/final-hipaa-privacy-rule-affects-dental-practices-records-access-requirements/",
-      "hechos": [
-        "ia-tratamiento-826"
-      ]
-    },
-    {
-      "titulo": "Adopción de IA en imagenología dental",
-      "formato": "Titular con dato (cifra verificada + fuente)",
-      "gancho": "El 22,8% ya usa IA radiológica",
-      "escenas": [
-        "El 22,8% de los dentistas ya usa IA en imagenología y diagnóstico, y un 25,4% planea sumarse pronto.",
-        "No es para que la máquina reemplace el ojo humano, sino para optimizar tiempos y respaldar tu análisis.",
-        "La IA te muestra hallazgos clave, pero tú siempre tienes la última palabra en el tratamiento."
-      ],
-      "cierre": "Suma DentRead a tu clínica ingresando al link.",
-      "fuente_url": "https://adanews.ada.org/ada-news/2026/december/hpi-allied-dental-education-program-graduates/",
-      "hechos": [
-        "ia-imagen-228"
-      ]
-    },
-    {
-      "titulo": "Agentes de IA y la clínica dental",
-      "formato": "Problema → solución",
-      "gancho": "Nvidia y OpenAI unen sus agentes IA",
-      "escenas": [
-        "Nvidia, OpenAI y Microsoft se unieron para hacer agentes de IA más útiles para tareas complejas.",
-        "En una clínica dental, esto significa herramientas capaces de conectar agenda, fichas e imágenes sin enredos.",
-        "Mientras los agentes de IA optimizan tu flujo digital, DentRead apoya tu lectura de radiografías para que elijas siempre lo mejor."
-      ],
-      "cierre": "Conoce el futuro del apoyo dental en dentread.com",
-      "fuente_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
-      "hechos": []
-    }
-  ],
+  "generado": "2026-12-08T22:17:50Z",
+  "guiones": [],
   "descartados": [],
-  "fuentes": 39
+  "fuentes": 34
 }
