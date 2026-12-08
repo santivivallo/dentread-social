@@ -212,5 +212,48 @@
   "hechos_disponibles": 17,
   "hechos_totales": 35,
   "bitacora_vacia": false
+ },
+ {
+  "generado": "2026-12-08",
+  "dias": 14,
+  "publicados": 7,
+  "esperados": 6,
+  "por_fuente": {
+   "data/evergreen": 4,
+   "news": 2,
+   "paper": 1
+  },
+  "descartes": 5,
+  "descartes_por_motivo": {
+   "sin_material": 5
+  },
+  "descartes_por_fuente": {
+   "news": 5
+  },
+  "llamadas_modelo": 28,
+  "llamadas_fallidas": 0,
+  "corridas": 7,
+  "corridas_a_mano": 0,
+  "corridas_por_cron": 7,
+  "auditoria_promedio": 91.6,
+  "auditoria_bajo_piso": 0,
+  "stock_noticias": 72,
+  "stock_noticias_en_30_dias": 66,
+  "papers_en_archivo": {
+   "vistos": 517,
+   "motivos": {
+    "revista_fuera_de_allowlist": 350,
+    "publicable": 22,
+    "diseno_no_señalizable": 142,
+    "titulo_concluyente": 3
+   },
+   "publicados": 4
+  },
+  "semanas_con_posts_de_datos": 14.0,
+  "mezcla_esperada": "news 3/6 · data 1/6 · evergreen 1/6 · paper 1/6",
+  "temas_publicables": 10,
+  "hechos_disponibles": 17,
+  "hechos_totales": 35,
+  "bitacora_vacia": false
  }
 ]
