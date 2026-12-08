@@ -1,61 +1,61 @@
 {
-  "fecha": "2026-12-06",
-  "generado": "2026-12-06T19:11:19Z",
+  "fecha": "2026-12-08",
+  "generado": "2026-12-08T00:26:56Z",
   "guiones": [
     {
-      "titulo": "IA en radiología: ¿moda o realidad?",
-      "formato": "Titular con dato (cifra verificada + fuente)",
-      "gancho": "¿La IA ya está en tu clínica?",
+      "titulo": "Auditorías de seguros más rápidas con IA",
+      "formato": "Última hora (noticia real con fuente)",
+      "gancho": "¿Pearl lanzó IA para reducir rechazos?",
       "escenas": [
-        "Muestra un gráfico rápido con el 22,8% de los dentistas usando IA para imagenología.",
-        "Explica que DentRead apoya tu ojo clínico, no lo reemplaza.",
-        "Cierra con el dentista tomando la decisión final frente a la pantalla."
+        "Salió la noticia de que Pearl lanzó 'Clean Claims', una herramienta de IA para reducir rechazos de seguros dentales.",
+        "Esto demuestra que la inteligencia artificial no viene a reemplazar al odontólogo, sino a agilizar la gestión administrativa y clínica.",
+        "Con DentRead aplicamos esa misma eficiencia asistida en tus radiografías, apoyando tu análisis para que trabajes más tranquilo."
       ],
-      "cierre": "La IA sugiere, tú decides. ¿Probamos DentRead?",
+      "cierre": "Descubre cómo apoyamos tu práctica en dentread.com",
+      "fuente_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQmhUeTZ3SVRJdkVKNzVURHZUVjRiZjVXcWxHUUktZC12c1VCWWVxSnJtUTlJNXhqRnlpV3NyUThEdkZzUjRsRTBpdmVwRjJCboznUFqM3BTUjJHZUg5cTZGVVFUNG9yWW43dXVXcEVfMnJEODdKTGktcnRfdmRuVHNMaE9WSWN3dXBWQnRIZlpPU3YyZGVPZ3cwVzg4ZmdXbm91YlM4VHF6V1pQRTY4aEU5SGhFaDVvZ2NtT0p2ZXhZYmUwZko1VUJROVQ5MjhZbW5ETVB3THRyMmQ4U1NPY3ZNY3BrQlJoc0E?oc=5",
+      "hechos": []
+    },
+    {
+      "titulo": "Tu IA no toma decisiones por ti",
+      "formato": "Pedimos disculpas (falso comunicado)",
+      "gancho": "Queremos pedir disculpas a nuestros usuarios",
+      "escenas": [
+        "Pedimos disculpas si pensaste que DentRead iba a diagnosticar por ti o firmar tus fichas clínicas.",
+        "La verdad es que el 82,6% de los dentistas no usa IA para tratamiento, porque el criterio clínico siempre es tuyo.",
+        "DentRead solo te da una segunda lectura rápida de radiografías para apoyarte, pero la decisión final la tomas tú."
+      ],
+      "cierre": "Prueba el apoyo asistido de DentRead en nuestra web.",
+      "fuente_url": "https://adanews.ada.org/ada-news/2026/november/final-hipaa-privacy-rule-affects-dental-practices-records-access-requirements/",
+      "hechos": [
+        "ia-tratamiento-826"
+      ]
+    },
+    {
+      "titulo": "Adopción de IA en imagenología dental",
+      "formato": "Titular con dato (cifra verificada + fuente)",
+      "gancho": "El 22,8% ya usa IA radiológica",
+      "escenas": [
+        "El 22,8% de los dentistas ya usa IA en imagenología y diagnóstico, y un 25,4% planea sumarse pronto.",
+        "No es para que la máquina reemplace el ojo humano, sino para optimizar tiempos y respaldar tu análisis.",
+        "La IA te muestra hallazgos clave, pero tú siempre tienes la última palabra en el tratamiento."
+      ],
+      "cierre": "Suma DentRead a tu clínica ingresando al link.",
       "fuente_url": "https://adanews.ada.org/ada-news/2026/december/hpi-allied-dental-education-program-graduates/",
       "hechos": [
         "ia-imagen-228"
       ]
     },
     {
-      "titulo": "No compres IA sin saber esto",
-      "formato": "No compres esto (anti-venta)",
-      "gancho": "¡No compres IA para tu clínica todavía!",
+      "titulo": "Agentes de IA y la clínica dental",
+      "formato": "Problema → solución",
+      "gancho": "Nvidia y OpenAI unen sus agentes IA",
       "escenas": [
-        "El dentista niega con la cabeza frente a un software complejo.",
-        "Muestra que el 82,6% de los dentistas no confía en la IA para planes de tratamiento.",
-        "Enfatiza que DentRead es solo una herramienta de apoyo para leer radiografías."
+        "Nvidia, OpenAI y Microsoft se unieron para hacer agentes de IA más útiles para tareas complejas.",
+        "En una clínica dental, esto significa herramientas capaces de conectar agenda, fichas e imágenes sin enredos.",
+        "Mientras los agentes de IA optimizan tu flujo digital, DentRead apoya tu lectura de radiografías para que elijas siempre lo mejor."
       ],
-      "cierre": "Tu criterio clínico es irremplazable. Infórmate en DentRead.",
-      "fuente_url": "https://adanews.ada.org/ada-news/2026/december/hpi-allied-dental-education-program-graduates/",
-      "hechos": [
-        "ia-tratamiento-826"
-      ]
-    },
-    {
-      "titulo": "¿Qué hace la competencia?",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "La competencia está usando IA, ¿y tú?",
-      "escenas": [
-        "Captura de pantalla de un titular sobre IA en imagenología dental.",
-        "Menciona que el mercado se mueve rápido hacia la digitalización.",
-        "Muestra a un dentista usando DentRead para optimizar su tiempo."
-      ],
-      "cierre": "Mantente a la vanguardia con DentRead. Agenda tu demo.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSUNzWW1qSVU5eHV3OWJmUHFDVElqM0RWVkZmVllmdjR5cHlMLWZhbmE1ZExDdng2X1Vta1o4aWNEeTdNYWduME4yYzhFY3NzNUdHQjVfU1NHMlJ5c3RFUExJUjJxYjBTSVllSzluQ3hfZ3FnMnY5eURjZUVjNnFHNFZTQWdQc3p4UDIwUkk4bXA5dWx2RXVna2F3NEFTbmVH?oc=5",
-      "hechos": []
-    },
-    {
-      "titulo": "¿Qué es un Agente de IA?",
-      "formato": "Efectos secundarios (prospecto con beneficios)",
-      "gancho": "¿Agentes de IA en tu consulta dental?",
-      "escenas": [
-        "Explica que un 'agente de IA' es un sistema capaz de ejecutar tareas autónomas.",
-        "Muestra cómo esto podría ayudar a organizar agendas o filtrar datos.",
-        "Advierte que en salud, el humano siempre debe supervisar el resultado."
-      ],
-      "cierre": "La tecnología avanza, pero el control es tuyo. Conoce más en DentRead.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GcnItR1dTM3A0U0RFeFJHUGtFWXNhbGVraExtelpRV0x6V05relUxRGw0Y2FqY0dwSmtPbXlaVWtBTG9IcXRLWDRCOWo4My1vRWZrdEVJelJRb3JkeTR4WHBabm9tODg?oc=5",
+      "cierre": "Conoce el futuro del apoyo dental en dentread.com",
+      "fuente_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
       "hechos": []
     }
   ],
