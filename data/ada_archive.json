@@ -6133,6 +6133,47 @@
    "score": 0.0,
    "buckets": [],
    "first_seen": "2026-W49"
+  },
+  "https://adanews.ada.org/ada-news/2026/december/ada-dental-content-committee-seeks-applicants/": {
+   "title": "ADA Dental Content Committee seeks applicants",
+   "published": "2026-12-07",
+   "category": "Practice",
+   "score": 6.0,
+   "buckets": [
+    "admin",
+    "workflow"
+   ],
+   "first_seen": "2026-W50"
+  },
+  "https://adanews.ada.org/ada-news/2026/december/governance-and-organizational-workgroup-vista-cova-review-input-from-town-hall/": {
+   "title": "Governance and Organizational Workgroup, Vista Cova review input from town hall",
+   "published": "2026-12-07",
+   "category": "Around The ADA",
+   "score": 0.0,
+   "buckets": [],
+   "first_seen": "2026-W50"
+  },
+  "https://adanews.ada.org/ada-news/2026/december/december-jada-outlines-oral-healthcares-role-in-promoting-environmental-sustainability/": {
+   "title": "December JADA outlines oral healthcare’s role in promoting environmental sustainability",
+   "published": "2026-12-07",
+   "category": "Science",
+   "score": 6.5,
+   "buckets": [
+    "clinica",
+    "workflow"
+   ],
+   "first_seen": "2026-W50"
+  },
+  "https://adanews.ada.org/ada-news/2026/december/survey-seeks-feedback-on-lead-apron-thyroid-collar-use/": {
+   "title": "Survey seeks feedback on lead apron, thyroid collar use",
+   "published": "2026-12-04",
+   "category": "Science",
+   "score": 10.0,
+   "buckets": [
+    "ai",
+    "datos"
+   ],
+   "first_seen": "2026-W50"
   }
  },
  "weeks": {
@@ -6958,8 +6999,14 @@
    "https://adanews.ada.org/ada-news/2026/december/ada-urges-congress-to-bring-ensuring-lasting-smiles-act-to-floor-for-vote/",
    "https://adanews.ada.org/ada-news/2026/december/hpi-allied-dental-education-program-graduates/",
    "https://adanews.ada.org/ada-news/2026/december/senate-passes-action-for-dental-health-act/"
+  ],
+  "2026-W50": [
+   "https://adanews.ada.org/ada-news/2026/december/ada-dental-content-committee-seeks-applicants/",
+   "https://adanews.ada.org/ada-news/2026/december/december-jada-outlines-oral-healthcares-role-in-promoting-environmental-sustainability/",
+   "https://adanews.ada.org/ada-news/2026/december/governance-and-organizational-workgroup-vista-cova-review-input-from-town-hall/",
+   "https://adanews.ada.org/ada-news/2026/december/survey-seeks-feedback-on-lead-apron-thyroid-collar-use/"
   ]
  },
- "runs": 555,
+ "runs": 565,
  "deepest_page": 12
 }

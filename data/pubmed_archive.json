@@ -4557,6 +4557,105 @@
    "preset": "economia",
    "first_seen": "2026-W48",
    "descartado": "revista_fuera_de_allowlist"
+  },
+  "43062832": {
+   "title": "Financial Incentives and Inequalities in Dental Care Delivery.",
+   "journal": "JAMA Netw Open",
+   "year": "2026",
+   "design": "",
+   "preset": "economia",
+   "first_seen": "2026-W50",
+   "descartado": "diseno_no_señalizable:Journal Article"
+  },
+  "43117735": {
+   "title": "Dental Service Use Among Medicaid Beneficiaries With Intellectual and Developmental Disabilities.",
+   "journal": "JAMA Netw Open",
+   "year": "2026",
+   "design": "",
+   "preset": "medicaid",
+   "first_seen": "2026-W50",
+   "descartado": "diseno_no_señalizable:Journal Article"
+  },
+  "42947301": {
+   "title": "Utilization of a Novel Inter-Specialty Consultation Service with Dentistry: A Descriptive Cross-Sectional Study.",
+   "journal": "Pediatr Dent",
+   "year": "2026",
+   "design": "",
+   "preset": "medicaid",
+   "first_seen": "2026-W50",
+   "descartado": "revista_fuera_de_allowlist"
+  },
+  "42808916": {
+   "title": "Examining Adverse Childhood Experiences as a Risk Factor for Preventive Dental Care and Tooth Decay: National Survey of Children's Health 2022-2023.",
+   "journal": "J Public Health Dent",
+   "year": "2026",
+   "design": "",
+   "preset": "medicaid",
+   "first_seen": "2026-W50",
+   "descartado": "diseno_no_señalizable:Journal Article"
+  },
+  "43140644": {
+   "title": "Determinants of patient satisfaction in public dental clinics of the Ministry of Health in Saudi Arabia: a national cross-sectional study of 62,428 survey responses.",
+   "journal": "Front Public Health",
+   "year": "2026",
+   "design": "",
+   "preset": "workforce",
+   "first_seen": "2026-W50",
+   "descartado": "diseno_no_señalizable:Journal Article"
+  },
+  "41952278": {
+   "title": "Role of Artificial Intelligence in Pediatric Dentistry: An Umbrella Review.",
+   "journal": "Int J Paediatr Dent",
+   "year": "2026",
+   "design": "Systematic Review",
+   "preset": "ia",
+   "first_seen": "2026-W50",
+   "descartado": "revista_fuera_de_allowlist"
+  },
+  "41110031": {
+   "title": "Artificial intelligence in early onset scoliosis: a scoping review.",
+   "journal": "Spine Deform",
+   "year": "2026",
+   "design": "",
+   "preset": "ia",
+   "first_seen": "2026-W50",
+   "descartado": "revista_fuera_de_allowlist"
+  },
+  "42241825": {
+   "title": "Artificial intelligence in forensic age assessment: a systematic review.",
+   "journal": "Leg Med (Tokyo)",
+   "year": "2026",
+   "design": "Systematic Review",
+   "preset": "ia",
+   "first_seen": "2026-W50",
+   "descartado": "revista_fuera_de_allowlist"
+  },
+  "41540778": {
+   "title": "The balance between artificial and human intelligence in clinical practice.",
+   "journal": "J Hand Surg Eur Vol",
+   "year": "2026",
+   "design": "",
+   "preset": "ia",
+   "first_seen": "2026-W50",
+   "descartado": "revista_fuera_de_allowlist"
+  },
+  "41826001": {
+   "title": "Artificial Intelligence and Its Applications in Oral Medicine-Part 1.",
+   "journal": "Dent Clin North Am",
+   "year": "2026",
+   "design": "",
+   "preset": "ia",
+   "first_seen": "2026-W50",
+   "descartado": "revista_fuera_de_allowlist"
+  },
+  "42486735": {
+   "title": "Future orthodontist skill framework: A World Federation of Orthodontists white paper.",
+   "journal": "J World Fed Orthod",
+   "year": "2026",
+   "design": "",
+   "preset": "ia",
+   "first_seen": "2026-W50",
+   "descartado": "revista_fuera_de_allowlist"
   }
  },
  "weeks": {
@@ -5079,7 +5178,20 @@
    "42330730",
    "42537896",
    "43091630"
+  ],
+  "2026-W50": [
+   "41110031",
+   "41540778",
+   "41826001",
+   "41952278",
+   "42241825",
+   "42486735",
+   "42808916",
+   "42947301",
+   "43062832",
+   "43117735",
+   "43140644"
   ]
  },
- "runs": 172
+ "runs": 182
 }

@@ -50,6 +50,7 @@
 
 ## Articles
 
+- [Consistency in clinical assessment · DentRead Insights](https://dentread-social.pages.dev/consistencia-evaluacion/): Inter-observer variability in radiographic interpretation is documented in the dental literature.
 - [Support for radiographic analysis · DentRead Insights](https://dentread-social.pages.dev/apoyo-analisis-radiografico/): Image review competes with the schedule, the patient in the chair and the time available.
 - [Purchasing decisions are centralizing · DentRead Insights](https://dentread-social.pages.dev/consolidacion-dso/): Purchasing decisions are centralizing. Selling to a practice and selling to a group are two different businesses.
 - [ADA responds to continued reports of MetLife offsetting payments owed to dentists · DentRead Insights](https://dentread-social.pages.dev/news-87041056/): The American Dental Association suggested that dentists request detailed information from MetLife regarding any discount or claim for overpayment collecti…
@@ -87,7 +88,6 @@
 - [My View: The future of dentistry isn't more technology. It's more humanity · DentRead Insights](https://dentread-social.pages.dev/news-6621490/): Increased work stress and anxiety affects a large number of dentists due to administrative and economic pressure. Given this situation, it is proposed to …
 - [CDT 2026 added 31 codes and none of the highlighted ones covers AI · DentRead Insights](https://dentread-social.pages.dev/cdt-sin-codigo-ia/): CDT 2026 added 31 codes and none of the highlighted ones covers AI. That is why the whole category sells treatment acceptance instead of model performance…
 - [Visual communication with the patient · DentRead Insights](https://dentread-social.pages.dev/comunicacion-visual-paciente/): A radiograph is evidence for the professional and an unreadable image for most patients.
-- [Consistency in clinical assessment · DentRead Insights](https://dentread-social.pages.dev/consistencia-evaluacion/): Inter-observer variability in radiographic interpretation is documented in the dental literature.
 - [Who practices and where · DentRead Insights](https://dentread-social.pages.dev/demografia-dentista/): Who practices and where. Distribution explains access better than headcount does.
 - [Coverage sets volume · DentRead Insights](https://dentread-social.pages.dev/medicaid-adultos/): Coverage sets volume. Where the benefit is broad, utilization rises: the bottleneck is coverage, not clinical capacity.
 - [Efficacy of supportive peri-implant therapy in the management of peri-implant mucositis and peri-implantitis: A systematic review · DentRead Insights](https://dentread-social.pages.dev/paper-41204923/): This systematic review of 25 studies (9 randomized controlled trials, 13 cohort, and 3 case-control) evaluated the effectiveness of supportive peri-implan…
@@ -136,6 +136,7 @@
 
 ### Artículos
 
+- [La variabilidad entre observadores en la interpretación radiográfica está documentada en la literatura odontológica · DentRead Insights](https://dentread-social.pages.dev/es/consistencia-evaluacion/): Un criterio parejo no se pide. Se sostiene con un registro que alguien mire. 🦷
 - [La revisión de imágenes convive con la agenda, el paciente en el sillón y el tiempo disponible · DentRead Insights](https://dentread-social.pages.dev/es/apoyo-analisis-radiografico/): Una segunda mirada no reemplaza a nadie. Ordena la primera. 🦷
 - [El mapa de clínicas cambió · DentRead Insights](https://dentread-social.pages.dev/es/consolidacion-dso/): Quien decide ya no está en el sillón. Vender a un grupo es otro negocio. 🦷
 - [Ajustaban cuentas descontándole a otros · DentRead Insights](https://dentread-social.pages.dev/es/news-87041056/): La cifra describe. No decide. La decisión sigue siendo de quien atiende. 🦷
@@ -173,7 +174,6 @@
 - [La tecnología no calma el agotamiento dental · DentRead Insights](https://dentread-social.pages.dev/es/news-6621490/): El promedio del país no es tu promedio. Medí el tuyo antes de compararte. 🦷
 - [Un gasto, no una línea de ingreso · DentRead Insights](https://dentread-social.pages.dev/es/cdt-sin-codigo-ia/): Ningún código paga por usar IA. Se paga el tratamiento que sí se termina. 🦷
 - [Una radiografía es evidencia para el profesional y una imagen ilegible para la mayoría de los pacientes · DentRead Insights](https://dentread-social.pages.dev/es/comunicacion-visual-paciente/): El paciente no ve lo que vos ves. Mostrarlo cambia la conversación. 🦷
-- [La variabilidad entre observadores en la interpretación radiográfica está documentada en la literatura odontológica · DentRead Insights](https://dentread-social.pages.dev/es/consistencia-evaluacion/): Un criterio parejo no se pide. Se sostiene con un registro que alguien mire. 🦷
 - [No faltan dentistas en todas partes · DentRead Insights](https://dentread-social.pages.dev/es/demografia-dentista/): Sumar un dentista lleva meses. Recuperar una hora de agenda, no. 🦷
 - [Cubrir no es lo mismo que pagar · DentRead Insights](https://dentread-social.pages.dev/es/medicaid-adultos/): Ampliar cobertura llena la agenda. Terminar el tratamiento es otro problema. 🦷
 - [25 estudios sobre implantes y un resultado borroso · DentRead Insights](https://dentread-social.pages.dev/es/paper-41204923/): Una revisión ordena lo que ya se sabía. Ahí se ve qué sigue sin estudiarse. 🦷
