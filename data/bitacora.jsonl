@@ -317,3 +317,4 @@
 {"ts": "2026-12-08T02:49:00+00:00", "evento": "corrida", "origen": "schedule", "corrida": "47973258304", "pedidos": 1, "listos": 1, "descartados": 0, "preview": false}
 {"ts": "2026-12-08T02:49:41+00:00", "evento": "publicado", "origen": "schedule", "corrida": "47973258304", "carpeta": "out/2026-12-08-consistencia-evaluacion", "plataformas": ["instagram"], "resultados": {"instagram": "17974008687207011"}}
 {"ts": "2026-12-08T22:17:50+00:00", "evento": "llamada_modelo", "origen": "schedule", "corrida": "48174434856", "ok": true, "modelo": "gemini-flash-latest", "motivo": "ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=40)"}
+{"ts": "2026-12-10T01:23:34+00:00", "evento": "llamada_modelo", "origen": "schedule", "corrida": "48447856723", "ok": true, "modelo": "gemini-flash-latest", "motivo": ""}
