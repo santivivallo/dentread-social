@@ -1,7 +1,69 @@
 {
-  "fecha": "2026-12-10",
-  "generado": "2026-12-10T01:23:34Z",
-  "guiones": [],
+  "fecha": "2026-12-11",
+  "generado": "2026-12-11T04:16:49Z",
+  "guiones": [
+    {
+      "titulo": "Escalar IA dental en software clínico",
+      "formato": "Última hora (noticia real con fuente)",
+      "gancho": "¿Tu software clínico ya analiza radiografías?",
+      "escenas": [
+        "Noticia del sector: Smile Brands anunció la integración a gran escala de la IA de Pearl mediante la plataforma Ascend by Dentrix.",
+        "Esto confirma una tendencia clara: los grandes grupos odontológicos están incorporando visión artificial directo en el flujo diario.",
+        "Ojo: la inteligencia artificial sirve como un segundo par de ojos para detectar detalles en las placas, pero el diagnóstico final siempre es del odontólogo.",
+        "Integrar lectura asistida ahorra minutos valiosos en box y mejora el diálogo con quien está en el sillón."
+      ],
+      "cierre": "Conoce cómo DentRead asiste la lectura de tus radiografías dentales en el enlace del perfil.",
+      "fuente_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcG94c3Rvb2V0cUFMUnBZU0N1MEpnbGVYWko0dVNmNWhXV0pJVTdWMW81RjBLc2MwTW84dnA0QXY2R1NyeE90UG05UFBmRjNsWUhtdHpzZ3Vpay0wMC0xSnFDQk9qR3JOa1lVOXdlVFY5X3hWSU5kRnFxbndIZmNPRlNzWnpIQkhKanhnWmVtVnU1OVc1S21TekZ5S3MzYkpLaTV2X0p3RC1sVlFUYV9za3pzMmZ6UGtESjdVSlQya3NZY1kySjQ5UDNJZTNIaU9j?oc=5",
+      "hechos": []
+    },
+    {
+      "titulo": "El mito de la IA diagnosticando sola",
+      "formato": "No vayas de listo (corrige un mito)",
+      "gancho": "La inteligencia artificial jamás te reemplazará",
+      "escenas": [
+        "Existe el mito de que los modelos de visión vienen a quitarle el criterio al odontólogo al revisar radiografías.",
+        "La realidad clínica es otra: los datos de la ADA muestran que el 82,6% de los dentistas no piensa delegar recomendaciones de tratamiento en una máquina.",
+        "Además, el 32,4% de los colegas declara estar sobrecargado de trabajo con la agenda llena.",
+        "La tecnología asiste marcando zonas de interés para que no se pase nada en días pesados; el criterio y la decisión son cien por ciento tuyos."
+      ],
+      "cierre": "Prueba DentRead y mantén el control total de tus diagnósticos en menos tiempo.",
+      "fuente_url": "https://adanews.ada.org/ada-news/2026/december/december-jada-outlines-oral-healthcares-role-in-promoting-environmental-sustainability/",
+      "hechos": [
+        "ia-tratamiento-826",
+        "dentistas-sobrecargados-324"
+      ]
+    },
+    {
+      "titulo": "La brecha en imagenología dental",
+      "formato": "Titular con dato (cifra verificada + fuente)",
+      "gancho": "Casi un cuarto de dentistas usa IA",
+      "escenas": [
+        "Según datos del panel HPI de la ADA, el 22,8% de los dentistas ya usa IA para imagenología.",
+        "Y no solo eso: otro 25,4% que todavía no la prueba tiene pensado sumarla pronto a su práctica.",
+        "Revisar decenas de bitewings al final de la jornada agota la vista y consume tiempo valioso de consulta.",
+        "Tener una segunda lectura automatizada agiliza el flujo de trabajo sin perder de vista que tú tomas la decisión."
+      ],
+      "cierre": "Súmate a la radiología asistida con DentRead. Escríbenos para agendar una demo.",
+      "fuente_url": "https://adanews.ada.org/ada-news/2026/december/hpi-allied-dental-education-program-graduates/",
+      "hechos": [
+        "ia-imagen-228"
+      ]
+    },
+    {
+      "titulo": "Agentes de triaje IA en salud",
+      "formato": "Problema → solución",
+      "gancho": "Menos llamadas repetitivas en tu consulta",
+      "escenas": [
+        "El problema diario: el teléfono de la clínica colapsa con dudas operativas y preguntas de pacientes que quitan tiempo clínico.",
+        "Un caso real publicado en salud oncológica demostró que un agente de IA logró reducir las llamadas derivadas directamente al equipo de enfermería al 26%.",
+        "¿Qué significa esto para una clínica dental? Que la automatización puede filtrar agendamientos, indicaciones postoperatorias o confirmaciones.",
+        "Así tu equipo se enfoca en box y en la atención directa, mientras herramientas como DentRead te respaldan en la lectura radiográfica."
+      ],
+      "cierre": "Optimiza la tecnología de tu consulta con DentRead. Más info en nuestro enlace.",
+      "fuente_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMFpUcWEydkV3MXBwRlAyb0dtbGdLOVVPWUZVM1BycU1HQXFSaXMxc1NXUXhVaDFPRFczUjAySWFvUzNLTjdwbk1MbS1KcHRLVTVFLUtmUGllTEFxS19xSHlVbmFheDJoVEs0YkhuaHEyVUV0MFR5VzNFZVBnT0NWVW42V0RHOXJkRnZqWWZHZld1dHdSTU5uOXdlUVdPZG8tYzhST2R0UQ?oc=5",
+      "hechos": []
+    }
+  ],
   "descartados": [],
-  "fuentes": 39
+  "fuentes": 34
 }
