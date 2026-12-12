@@ -319,3 +319,4 @@
 {"ts": "2026-12-08T22:17:50+00:00", "evento": "llamada_modelo", "origen": "schedule", "corrida": "48174434856", "ok": true, "modelo": "gemini-flash-latest", "motivo": "ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=40)"}
 {"ts": "2026-12-10T01:23:34+00:00", "evento": "llamada_modelo", "origen": "schedule", "corrida": "48447856723", "ok": true, "modelo": "gemini-flash-latest", "motivo": ""}
 {"ts": "2026-12-11T04:16:49+00:00", "evento": "llamada_modelo", "origen": "schedule", "corrida": "48711942205", "ok": true, "modelo": "gemini-flash-latest", "motivo": ""}
+{"ts": "2026-12-12T04:02:14+00:00", "evento": "llamada_modelo", "origen": "schedule", "corrida": "48928251866", "ok": true, "modelo": "gemini-flash-latest", "motivo": "ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=40)"}
