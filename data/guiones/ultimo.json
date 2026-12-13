@@ -1,58 +1,7 @@
 {
-  "fecha": "2026-12-12",
-  "generado": "2026-12-12T04:02:14Z",
-  "guiones": [
-    {
-      "titulo": "El salto de la IA al box clínico",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "¿La IA pasará al box en 2027?",
-      "escenas": [
-        "Un reporte de DrBicuspid plantea que la IA pasará de la recepción directo al box clínico en 2027, aunque la confianza sigue siendo la gran barrera.",
-        "Esto no se trata de reemplazar el criterio clínico: según datos de la ADA, el 82,6% de los dentistas descarta tajantemente usar IA para decidir tratamientos.",
-        "El verdadero aporte está en el apoyo visual: herramientas que detectan patrones en radiografías para que tú revises con mayor agilidad."
-      ],
-      "cierre": "La IA asiste, pero el diagnóstico es siempre tuyo. Descubre el apoyo visual de DentRead.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa25rRXhfVVhOTVBEX2ozUUtLYi01b1pna1dqRXpsdnJBX0xqY09TMmJoQ09IVE9DR2VhRzh1NGZ3UjdSdXVBU3BrSlA2TFlqMFgxTGxfQlRFa1FVdUNsaEhCSENpUnBzN0JyeklfbFFiMFBzTUFvc2F1ZTY1ekF6T050bF9RS1lfcmtHOVlzLXgtSHNYRV9seTA5MXd1dU9yS1dZbmpsdUpKYWFvbDRJT3lISDRJakFjY2RSUWZiaDBEQ2twcURvclNjTVN1WGNaT0lOYjdEWHJmMHBRYjBkSDl3?oc=5",
-      "hechos": [
-        "ia-tratamiento-826"
-      ]
-    },
-    {
-      "titulo": "Por qué no debes delegar tu criterio",
-      "formato": "No compres esto (anti-venta)",
-      "gancho": "No compres IA para diagnosticar por ti",
-      "escenas": [
-        "Si buscas un software que defina tratamientos de forma autónoma, esto no es para tu clínica.",
-        "El 32,4% de los dentistas reporta sobrecarga de trabajo, y la tecnología debe ser un alivio operativo, no un riesgo ético.",
-        "La inteligencia artificial radiológica marca contrastes y zonas dudosas como una segunda mirada, pero la decisión médica es intransferible."
-      ],
-      "cierre": "Usa la IA como un copiloto confiable. Agenda una demo con DentRead y mantén el control.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRDkxNURjcDlyWDV4WWk1YzNPT09sazd2b24taVc3N0JEcUpaRHFLbDRjR3c4OHlZaFd2QjRpOHd3dG5aS2xlbC0zbkF4VGFrc01BYmM1YXJIRW9Gb0JSWnNuR1RjNDE5NWYxT3pVVUNzbnAxLVZUTVVoQ0JjNmJtc25lTHVBVzBxWk4tZUJFZTRMaFQxZnNPeU10M0tEc3d3dDN3M2kzdWZiSnRMZWlTbmYtdzZDeEViOVBIc290dGE3Snp5?oc=5",
-      "hechos": [
-        "dentistas-sobrecargados-324"
-      ]
-    },
-    {
-      "titulo": "Adopción de IA en imagenología dental",
-      "formato": "Titular con dato (cifra verificada + fuente)",
-      "gancho": "El 22,8% de dentistas usa IA radiológica",
-      "escenas": [
-        "Según la ADA, el 22,8% de los dentistas ya usa IA para imagenología, y otro 25,4% evalúa sumarla pronto a su práctica.",
-        "La industria avanza rápido: recientemente Smile Brands expandió el acceso a la IA dental de Pearl en sus clínicas asociadas.",
-        "La clave de esta tendencia no es acelerar el alta sin mirar, sino contar con una segunda lectura objetiva en radiografías complejas."
-      ],
-      "cierre": "Súmate al cambio tecnológico con criterio clínico profesional. Conoce cómo DentRead apoya tus lecturas.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEdMbzRxYzRoeFo2M0JfXzNwZjhZaGpFbjRWTmVPc1AwdFF6NVQtSlg5ZXZiNV9QdGpJZ0lqWURodE41OC11NU5KOXV2ZFBZRDl3bGlBNUZKZXlOX0huR2lBX1FMVXc2NUd6ZW5nQ0ZlRUVycVhoWGRNVF91SDQwMEpzd0RHZw?oc=5",
-      "hechos": [
-        "ia-imagen-228"
-      ]
-    }
-  ],
-  "descartados": [
-    {
-      "titulo": "Voz con IA en la recepción dental",
-      "motivo": "cifras sin respaldo: 100, 24, 7"
-    }
-  ],
+  "fecha": "2026-12-13",
+  "generado": "2026-12-13T02:40:18Z",
+  "guiones": [],
+  "descartados": [],
   "fuentes": 34
 }
