@@ -1,57 +1,59 @@
 {
-  "fecha": "2026-12-15",
-  "generado": "2026-12-15T08:28:29Z",
+  "fecha": "2026-12-16",
+  "generado": "2026-12-16T05:00:04Z",
   "guiones": [
     {
-      "titulo": "Integración de IA en clínicas",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "Nuevas alianzas llevan IA a más clínicas",
-      "escenas": [
-        "Salió la noticia: Smile Brands amplía el acceso a la IA dental de Pearl en sus clínicas.",
-        "Esto confirma una tendencia clara: cada vez más redes integran tecnología para optimizar la lectura de imágenes radiográficas.",
-        "En DentRead sabemos que la clave de estas herramientas no es reemplazar al profesional, sino darle un soporte rápido para agilizar la revisión visual.",
-        "La IA detecta patrones en las imágenes, pero tú como dentista siempre tienes la palabra final en el diagnóstico."
-      ],
-      "cierre": "Prueba DentRead hoy y optimiza la revisión de tus radiografías.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEdMbzRxYzRoeFo2M0JfXzNwZjhZaGpFbjRWTmVPc1AwdFF6NVQtSlg5ZXZiNV9QdGpJZ0lqWURodE41OC11NU5KOXV2ZFBZRDl3bGlBNUZKZXlOX0huR2lBX1FMVXc2NUd6ZW5nQ0ZlRUVycVhoWGRNVF91SDQwMEpzd0RHZw?oc=5",
-      "hechos": []
-    },
-    {
-      "titulo": "Adopción de IA en imagenología",
+      "titulo": "Adopción de IA en imagenología dental",
       "formato": "Titular con dato (cifra verificada + fuente)",
-      "gancho": "¿Usas IA para revisar las radiografías?",
+      "gancho": "El 22,8% de dentistas usa IA radiológica",
       "escenas": [
-        "Un 22,8% de los dentistas ya usa inteligencia artificial en imagenología y diagnóstico.",
-        "Además, otro 25,4% tiene pensado sumarla a su flujo de trabajo pronto.",
-        "Con DentRead, puedes analizar tus radiografías en segundos y contar con un apoyo visual claro.",
-        "Recuerda que la IA jamás reemplaza tu criterio: el profesional evalúa y decide el tratamiento."
+        "Un 22,8% de los odontólogos ya analiza sus imágenes con apoyo de IA, según el ADA HPI.",
+        "DentRead se integra a tu consulta para marcar hallazgos clave en segundos, sin alterar tu rutina.",
+        "Revisas las sugerencias de la tecnología directamente en la pantalla mientras mantienes el control total.",
+        "Recuerda: la IA apoya y agiliza el análisis, pero tú siempre tomas la decisión final."
       ],
-      "cierre": "Descubre cómo DentRead apoya tu trabajo clínico diario.",
-      "fuente_url": "https://adanews.ada.org/ada-news/2026/december/hpi-allied-dental-education-program-graduates/",
+      "cierre": "Prueba DentRead hoy y optimiza tu tiempo clínico.",
+      "fuente_url": "https://adanews.ada.org/ada-news/2026/december/ada-dental-content-committee-seeks-applicants/",
       "hechos": [
         "ia-imagen-228"
       ]
     },
     {
-      "titulo": "Colaboración hombre-IA en salud",
-      "formato": "Problema → solución",
-      "gancho": "La colaboración entre humanos e IA avanza",
+      "titulo": "El mito de la IA en recomendaciones clínicas",
+      "formato": "No vayas de listo (corrige un mito)",
+      "gancho": "La IA no decide tus planes clínicos",
       "escenas": [
-        "Revisar exámenes complejos consume mucho tiempo y puede generar fatiga visual en la rutina clínica.",
-        "Un reciente estudio de Nature mostró que la colaboración bidireccional entre expertos e IA mejora el desempeño de ambos en salud.",
-        "Esto demuestra que el trabajo en equipo entre el profesional y la tecnología es el camino eficiente.",
-        "Llevado a la odontología, DentRead actúa como ese segundo par de ojos en tus radiografías para facilitar tu trabajo diario."
+        "Existe el mito de que los programas de IA le dicen al odontólogo qué tratamiento ejecutar.",
+        "Los datos son claros: el 82,6% de los dentistas no piensa usar IA para planificar tratamientos.",
+        "DentRead no impone conductas ni reemplaza tu visión experta sobre el paciente.",
+        "Su función es marcar detalles radiográficos para que tú decidas con toda la información sobre la mesa."
       ],
-      "cierre": "Integra DentRead en tu consulta y trabaja con el respaldo de la IA.",
+      "cierre": "Suma DentRead a tu flujo de trabajo profesional.",
+      "fuente_url": "https://adanews.ada.org/ada-news/2026/december/hpi-allied-dental-education-program-graduates/",
+      "hechos": [
+        "ia-tratamiento-826"
+      ]
+    },
+    {
+      "titulo": "Colaboración humano-IA en el diagnóstico médico",
+      "formato": "Problema → solución",
+      "gancho": "Equipos humano e IA logran mejores resultados",
+      "escenas": [
+        "Un estudio de Nature demuestra que la colaboración bidireccional entre expertos e IA mejora el desempeño de ambos en evaluación de imágenes.",
+        "El problema es la sobrecarga visual al revisar decenas de exámenes al día en la clínica.",
+        "La solución no es delegar, sino trabajar a la par con asistentes digitales especializados.",
+        "Con DentRead, aplicas este principio científico a tus radiografías: la IA detecta, el odontólogo decide."
+      ],
+      "cierre": "Prueba la asistencia de DentRead en tu consulta.",
       "fuente_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3U21TdnFuVEpWdTB3M3VLNHBLLVhFbDJFWG9ORWdmaER2R2lWVXZZUDhyWWZsdDVCd282YXBIbmRDRExVVTBuRWhJSy1UdG11bzdLbnhGXzIxTFc0enNB?oc=5",
       "hechos": []
     }
   ],
   "descartados": [
     {
-      "titulo": "Criterio profesional frente a la IA",
+      "titulo": "No compres software que reemplace tu criterio",
       "motivo": "cifras sin respaldo: 100"
     }
   ],
-  "fuentes": 34
+  "fuentes": 39
 }
