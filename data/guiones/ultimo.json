@@ -1,68 +1,52 @@
 {
-  "fecha": "2026-12-16",
-  "generado": "2026-12-16T20:17:01Z",
+  "fecha": "2026-12-17",
+  "generado": "2026-12-17T17:11:51Z",
   "guiones": [
     {
-      "titulo": "Integración masiva de IA en clínicas",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "¿Smile Brands integrando IA radiográfica en clínicas?",
+      "titulo": "IA en el mercado dental",
+      "formato": "Titular con dato (cifra verificada + fuente)",
+      "gancho": "El mercado de IA dental crece rápido.",
       "escenas": [
-        "Salió la noticia de que Smile Brands Expand Access to Pearl's Dental AI.",
-        "Esto demuestra cómo las grandes cadenas aceleran la adopción de inteligencia artificial.",
-        "En DentRead sabemos que la tecnología suma, pero el diagnóstico definitivo siempre es tuyo.",
-        "DentRead te ayuda a optimizar lecturas radiográficas en tu día a día sin perder el control clínico."
+        "Texto en pantalla: 'IA en odontología: 6.8 mil millones para 2036'.",
+        "El dentista mira una radiografía en su monitor.",
+        "Texto: 'La tecnología avanza, pero el criterio clínico es tuyo'."
       ],
-      "cierre": "Prueba DentRead hoy y eleva el flujo de trabajo en tu consulta.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEdMbzRxYzRoeFo2M0JfXzNwZjhZaGpFbjRWTmVPc1AwdFF6NVQtSlg5ZXZiNV9QdGpJZ0lqWURodE41OC11NU5KOXV2ZFBZRDl3bGlBNUZKZXlOX0huR2lBX1FMVXc2NUd6ZW5nQ0ZlRUVycVhoWGRNVF91SDQwMEpzd0RHZw?oc=5",
+      "cierre": "La IA es una herramienta, tú eres el experto. ¿Ya la usas en tu clínica?",
+      "fuente_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMDRadHRBRHowMTBvYU9RQXVlMlIyZElSY1RWMG5pMGtxeFIxd1paRFlkVlNOVkVtdFFiekVCdVVqVTV6S3BrSUlQZWE4b24tWHQ0bkR0QU5nVUZqeFhWQzl4SkJhVTN2RUVTNE8xS0xrVkpCQ0JHTk90d0oxUUlLX3dFZzJmbXNUNlJ0Q3huYW9BNFdlWndFOWk4eHRyU0FzM282cHJHSlBNcnFPblpFZnFXREUtVlNqSVh2TDY0ZzlIeG5UZ2Jvaw?oc=5",
       "hechos": []
     },
     {
-      "titulo": "Adopción real de la IA en imagenología",
-      "formato": "Titular con dato (cifra verificada + fuente)",
-      "gancho": "¿Cuántos odontólogos usan IA en radiografías hoy?",
+      "titulo": "IA: ¿Diagnóstico o apoyo?",
+      "formato": "No vayas de listo (corrige un mito)",
+      "gancho": "La IA no reemplaza tu diagnóstico clínico.",
       "escenas": [
-        "Un 22,8% de los dentistas encuestados ya usa IA para imagenología y diagnóstico.",
-        "Además, otro 25,4% planea sumarla pronto a su consulta.",
-        "La herramienta no reemplaza tu criterio: te apoya para ver detalles más rápido y con mayor respaldo.",
-        "DentRead es esa segunda mirada que agiliza tu trabajo clínico y te da tranquilidad."
+        "Dentista negando con la cabeza frente a una pantalla.",
+        "Texto: 'La IA apoya, el odontólogo decide'.",
+        "El dentista revisa la radiografía con DentRead y valida el hallazgo."
       ],
-      "cierre": "Súmate al cambio y apóyate en DentRead para analizar tus radiografías.",
-      "fuente_url": "https://adanews.ada.org/",
-      "hechos": [
-        "ia-imagen-228"
-      ]
+      "cierre": "Usa la tecnología para potenciar tu ojo clínico, no para reemplazarlo. ¡Prueba DentRead!",
+      "fuente_url": "https://pubmed.ncbi.nlm.nih.gov/42184717/",
+      "hechos": []
     },
     {
-      "titulo": "La sobrecarga del dentista y la IA",
-      "formato": "Problema → solución",
-      "gancho": "¿Te sientes desbordado por la carga laboral?",
+      "titulo": "Agentes de IA: ¿Qué significan?",
+      "formato": "Última hora (noticia real con fuente)",
+      "gancho": "Llegan los agentes de IA a todo.",
       "escenas": [
-        "El 32,4% de los dentistas encuestados declara estar sobrecargado de trabajo.",
-        "Pasar horas revisando fichas y radiografías al final del día aumenta el cansancio.",
-        "DentRead analiza tus radiografías como un asistente de apoyo en segundos.",
-        "El odontólogo siempre decide, pero DentRead te ahorra tiempo valioso de revisión."
+        "Imagen de un asistente virtual trabajando.",
+        "Explicación: Los agentes de IA no solo responden, ejecutan tareas complejas.",
+        "En clínica: Esto significa automatizar procesos administrativos y de gestión."
       ],
-      "cierre": "Reduce tu sobrecarga clínica probando DentRead ahora.",
-      "fuente_url": "https://adanews.ada.org/",
-      "hechos": [
-        "dentistas-sobrecargados-324"
-      ]
-    },
-    {
-      "titulo": "Colaboración Humano-IA en diagnóstico por imagen",
-      "formato": "X razones por las que…",
-      "gancho": "¿Por qué trabajar junto a la IA funciona?",
-      "escenas": [
-        "Un estudio de Nature sobre tumores cerebrales demostró que la colaboración bidireccional humano-IA mejora el rendimiento de ambos.",
-        "Primera razón: la IA detecta patrones sutiles en segundos.",
-        "Segunda razón: la decisión final del profesional garantiza la precisión clínica real.",
-        "Llevado a tu consulta, DentRead actúa como ese apoyo visual para tus radiografías odontológicas."
-      ],
-      "cierre": "Potencia tu criterio médico probando DentRead en tu práctica clínica.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3U21TdnFuVEpWdTB3M3VLNHBLLVhFbDJFWG9ORWdmaER2R2lWVXZZUDhyWWZsdDVCd282YXBIbmRDRExVVTBuRWhJSy1UdG11bzdLbnhGXzIxTFc0enNB?oc=5",
+      "cierre": "La IA evoluciona para liberarte de tareas repetitivas. Mantente al día con DentRead.",
+      "fuente_url": "https://blog.google/technology/ai/google-gemini-update-december-2026/",
       "hechos": []
     }
   ],
-  "descartados": [],
-  "fuentes": 39
+  "descartados": [
+    {
+      "titulo": "Adopción de IA en la clínica",
+      "motivo": "cifras sin respaldo: 1, 2, 3"
+    }
+  ],
+  "fuentes": 29
 }
