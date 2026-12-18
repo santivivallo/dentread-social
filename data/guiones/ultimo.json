@@ -1,52 +1,65 @@
 {
-  "fecha": "2026-12-17",
-  "generado": "2026-12-17T17:11:51Z",
+  "fecha": "2026-12-18",
+  "generado": "2026-12-18T16:41:49Z",
   "guiones": [
     {
-      "titulo": "IA en el mercado dental",
+      "titulo": "Adopción de IA en clínicas",
       "formato": "Titular con dato (cifra verificada + fuente)",
-      "gancho": "El mercado de IA dental crece rápido.",
+      "gancho": "¿Cuántos dentistas usan IA hoy?",
       "escenas": [
-        "Texto en pantalla: 'IA en odontología: 6.8 mil millones para 2036'.",
-        "El dentista mira una radiografía en su monitor.",
-        "Texto: 'La tecnología avanza, pero el criterio clínico es tuyo'."
+        "Un titular reciente muestra que el 43,3% de los dentistas ya usa inteligencia artificial en su consulta para al menos una tarea.",
+        "Además, un 22,8% la ocupa específicamente en radiografías e imágenes clínicas.",
+        "No es para que la máquina reemplace al profesional, sino para optimizar tiempos en la lectura inicial."
       ],
-      "cierre": "La IA es una herramienta, tú eres el experto. ¿Ya la usas en tu clínica?",
-      "fuente_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMDRadHRBRHowMTBvYU9RQXVlMlIyZElSY1RWMG5pMGtxeFIxd1paRFlkVlNOVkVtdFFiekVCdVVqVTV6S3BrSUlQZWE4b24tWHQ0bkR0QU5nVUZqeFhWQzl4SkJhVTN2RUVTNE8xS0xrVkpCQ0JHTk90d0oxUUlLX3dFZzJmbXNUNlJ0Q3huYW9BNFdlWndFOWk4eHRyU0FzM282cHJHSlBNcnFPblpFZnFXREUtVlNqSVh2TDY0ZzlIeG5UZ2Jvaw?oc=5",
-      "hechos": []
+      "cierre": "Prueba DentRead y deja que la IA organice el análisis mientras tú tomas la decisión final.",
+      "fuente_url": "https://adanews.ada.org/ada-news/2026/december/ada-dental-content-committee-seeks-applicants/",
+      "hechos": [
+        "ia-adopcion-433",
+        "ia-imagen-228"
+      ]
     },
     {
-      "titulo": "IA: ¿Diagnóstico o apoyo?",
+      "titulo": "La función real de la IA dental",
       "formato": "No vayas de listo (corrige un mito)",
-      "gancho": "La IA no reemplaza tu diagnóstico clínico.",
+      "gancho": "La IA no hace tu trabajo",
       "escenas": [
-        "Dentista negando con la cabeza frente a una pantalla.",
-        "Texto: 'La IA apoya, el odontólogo decide'.",
-        "El dentista revisa la radiografía con DentRead y valida el hallazgo."
+        "Existe el mito de que la IA viene a diagnosticar por ti en la clínica.",
+        "Pero la evidencia muestra que el 82,6% de los dentistas no piensa usar IA para recomendaciones de tratamiento.",
+        "La tecnología apoya la detección visual en las radiografías, pero el criterio clínico siempre es tuyo."
       ],
-      "cierre": "Usa la tecnología para potenciar tu ojo clínico, no para reemplazarlo. ¡Prueba DentRead!",
+      "cierre": "Suma DentRead como tu segundo par de ojos y mantén el control total de tus diagnósticos.",
       "fuente_url": "https://pubmed.ncbi.nlm.nih.gov/42184717/",
+      "hechos": [
+        "ia-tratamiento-826"
+      ]
+    },
+    {
+      "titulo": "Integraciones en la industria",
+      "formato": "Última hora (noticia real con fuente)",
+      "gancho": "Nuevas alianzas de IA dental",
+      "escenas": [
+        "Noticia de última hora en el sector: Smile Brands expandió el acceso a la IA dental de Pearl.",
+        "Este tipo de avances confirma que la lectura asistida por IA ya es parte del estándar operativo.",
+        "Herramientas como DentRead te permiten integrar este apoyo radiológico directamente en tu flujo de trabajo diario."
+      ],
+      "cierre": "Descubre cómo DentRead agiliza la revisión de tus radiografías hoy mismo.",
+      "fuente_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEdMbzRxYzRoeFo2M0JfXzNwZjhZaGpFbjRWTmVPc1AwdFF6NVQtSlg5ZXZiNV9QdGpJZ0lqWURodE41OC11NU5KOXV2ZFBZRDl3bGlBNUZKZXlOX0huR2lBX1FMVXc2NUd6ZW5nQ0ZlRUVycVhoWGRNVF91SDQwMEpzd0RHZw?oc=5",
       "hechos": []
     },
     {
-      "titulo": "Agentes de IA: ¿Qué significan?",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "Llegan los agentes de IA a todo.",
+      "titulo": "Agentes de IA en el flujo de trabajo",
+      "formato": "Antiguo vs nuevo",
+      "gancho": "Google lanza nuevos agentes IA",
       "escenas": [
-        "Imagen de un asistente virtual trabajando.",
-        "Explicación: Los agentes de IA no solo responden, ejecutan tareas complejas.",
-        "En clínica: Esto significa automatizar procesos administrativos y de gestión."
+        "Google presentó su nuevo agente Gemini, diseñado para anticiparse a tareas complejas y ejecutar pasos de forma autónoma.",
+        "Para una clínica dental, esto marca la diferencia entre buscar información manualmente o tener procesos de gestión que se ejecutan solos en segundo plano.",
+        "Mientras los agentes se encargan del flujo administrativo, herramientas de nicho como DentRead te apoyan en la lectura previa de radiografías."
       ],
-      "cierre": "La IA evoluciona para liberarte de tareas repetitivas. Mantente al día con DentRead.",
-      "fuente_url": "https://blog.google/technology/ai/google-gemini-update-december-2026/",
+      "cierre": "Moderniza tu consulta con tecnología de punta y optimiza tu tiempo clínico con DentRead.",
+      "fuente_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
       "hechos": []
     }
   ],
-  "descartados": [
-    {
-      "titulo": "Adopción de IA en la clínica",
-      "motivo": "cifras sin respaldo: 1, 2, 3"
-    }
-  ],
-  "fuentes": 29
+  "descartados": [],
+  "fuentes": 39
 }
