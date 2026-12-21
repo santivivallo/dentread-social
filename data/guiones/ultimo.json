@@ -1,57 +1,7 @@
 {
-  "fecha": "2026-12-20",
-  "generado": "2026-12-20T16:04:13Z",
-  "guiones": [
-    {
-      "titulo": "IA en la consulta: ¿Aliado o enemigo?",
-      "formato": "No vayas de listo (corrige un mito)",
-      "gancho": "¿La IA va a reemplazar tu juicio?",
-      "escenas": [
-        "Mito: 'La IA toma las decisiones por mí'.",
-        "Realidad: La IA es una herramienta de apoyo, no un reemplazo.",
-        "El 82,6% de los dentistas no planea usar IA para recomendaciones de tratamiento.",
-        "Tú eres el profesional, la IA solo te ayuda a ver mejor."
-      ],
-      "cierre": "Usa la tecnología a tu favor, pero mantén el control. ¿Qué opinas?",
-      "fuente_url": "https://pubmed.ncbi.nlm.nih.gov/42184717/",
-      "hechos": [
-        "ia-tratamiento-826"
-      ]
-    },
-    {
-      "titulo": "¿El fin de la radiografía manual?",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "Nueva tecnología detecta caries automáticamente.",
-      "escenas": [
-        "SOTA Cloud lanza 'Smart Detect' para análisis de radiografías.",
-        "La IA ayuda a identificar hallazgos, pero el diagnóstico final es tuyo.",
-        "Recuerda: la IA es un asistente, no un colega con título.",
-        "La tecnología avanza, pero tu criterio clínico es irreemplazable."
-      ],
-      "cierre": "¿Ya integraste IA en tu flujo de trabajo? Cuéntanos en los comentarios.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbGhWODM3bnZEOUdGZE1CTkdwcjBDU3VheG5HOXhjckhnUWN5em1YMi0wN3JOY0gtMFBpVmoxSXlORjhBOVJqOVNVYkNtQjB6WEUxRTQyZzgwYk1ZMVRSSXFGb3BZWXNWWmxha0M1dl85U1dvcC0zdmxLdWY3WExxRnBtMG11dS1YU2tsQ3JMS00ydmxIeGE3ZndVQWdRdkxHMjFEU0hIaFA4c3M1WWl4UmZXXzBuQmN0OWR0TVpYNExieExvRjZDSWhUci10Zw?oc=5",
-      "hechos": []
-    },
-    {
-      "titulo": "¿Qué es un 'Agente de IA'?",
-      "formato": "Efectos secundarios (prospecto con beneficios)",
-      "gancho": "¿Qué significa un 'Agente de IA' hoy?",
-      "escenas": [
-        "No es solo un chatbot; es un sistema que ejecuta tareas complejas.",
-        "En salud, estos agentes pueden organizar flujos de trabajo y optimizar tiempos.",
-        "Beneficio: Menos carga administrativa para tu clínica.",
-        "Advertencia: Siempre requiere supervisión humana. La IA propone, tú dispones."
-      ],
-      "cierre": "La IA es el futuro de la gestión clínica. ¿Estás listo para delegar?",
-      "fuente_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwRXBJZ0tFRHpzdlBEMmlzU0w1RGFoZWl3M2QzdlFycWRkQjJzWUlsazVEdkV2eXNzMGJlLUJHeXRoaHZaV2E1T3dpU1J3Z2pVSDJ4Ni1xXzBnRVZFYmhnVzVkTVZhM1hNQlp5Vko4MGh2MlnSAXNBVV95cUxQcEVwSWdLRUR6c3ZQRDJpc1NMNURhaGVpdzNkM3ZRcnFkZEIyc1lJbGs1RHZFdnlzczBiZS1CR3l0aGh2WldhNU93aVNSd2dqVUgyeDYtcV8wZ0VWRWJoZ1c1ZE1WYTNYTUJaeVZKODBodjJZ?oc=5",
-      "hechos": []
-    }
-  ],
-  "descartados": [
-    {
-      "titulo": "¿Por qué la IA está en todas partes?",
-      "motivo": "cifras sin respaldo: 6800"
-    }
-  ],
+  "fecha": "2026-12-21",
+  "generado": "2026-12-21T20:08:33Z",
+  "guiones": [],
+  "descartados": [],
   "fuentes": 34
 }
