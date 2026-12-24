@@ -1,43 +1,7 @@
 {
-  "fecha": "2026-12-23",
-  "generado": "2026-12-23T17:50:31Z",
-  "guiones": [
-    {
-      "titulo": "¿La IA inventa hallazgos en radiografías?",
-      "formato": "Última hora (noticia real con fuente)",
-      "gancho": "¿Tu IA dental está inventando hallazgos?",
-      "escenas": [
-        "Muestra un titular de prensa sobre la evaluación de reportes de IA en radiografías panorámicas.",
-        "Explica que la precisión es clave y que la IA es solo una herramienta de apoyo.",
-        "Recuerda que el criterio clínico del dentista es lo único que manda en el diagnóstico final."
-      ],
-      "cierre": "No delegues tu juicio. DentRead te apoya, tú decides.",
-      "fuente_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2hvNEt1ZW1VbEVjaVpHcDlJbHJEbkhqVmJMbEFJV0lxcGpTb3h6emZsVzZISmo2NmFMU05nUzUtaDhyd3lRMU5uaEpqZnNEMGNaWFRRQ2RWaFRWSmdJVmVERWdGcENrS0RzN2lvRjhlNmR1MDBLdmRvdnRtRFJGZUx6TjJLZENjZjlrbkNkaFgydHU0ZnNfLW0zc1JRNkl0bzVXcWJOeVR4LUJMVzFDYzNkYmNYRVhq?oc=5",
-      "hechos": []
-    },
-    {
-      "titulo": "Agentes de IA: ¿Qué significan para ti?",
-      "formato": "Efectos secundarios (prospecto con beneficios)",
-      "gancho": "¿Qué son los agentes de IA?",
-      "escenas": [
-        "Explica que los agentes de IA son sistemas que pueden realizar tareas autónomas, como gestionar citas o datos.",
-        "Advierte que, aunque prometen eficiencia, la responsabilidad final sobre la salud del paciente es siempre del profesional.",
-        "Menciona que la tendencia es integrar estas herramientas para facilitar la gestión, no para diagnosticar."
-      ],
-      "cierre": "La tecnología avanza, pero tu criterio es irremplazable. ¿Quieres saber más?",
-      "fuente_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZSWxRTElRTHl2VXlFS29ISkdHX3lXY2VTVWVsT0dnVHZmY0Z1eU9UOTdrb2JuZU1kMWh0TGI5Z09HbEg2Mmd1OFpkcUtOU01iSXdZX0JWQ1ppbmhxSkNMRg?oc=5",
-      "hechos": []
-    }
-  ],
-  "descartados": [
-    {
-      "titulo": "IA sin juicio clínico: un error grave",
-      "motivo": "cifras sin respaldo: 100"
-    },
-    {
-      "titulo": "¿Por qué usar IA en tu clínica?",
-      "motivo": "cifras sin respaldo: 1, 2, 3"
-    }
-  ],
-  "fuentes": 39
+  "fecha": "2026-12-24",
+  "generado": "2026-12-24T17:37:56Z",
+  "guiones": [],
+  "descartados": [],
+  "fuentes": 34
 }
